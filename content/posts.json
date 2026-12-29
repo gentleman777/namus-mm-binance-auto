@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "text": "Bitcoin's long-term story is built around a simple idea: a scarce digital asset with a transparent supply schedule. Understanding the design is more useful than reacting to every daily candle. #Bitcoin #BTC #CryptoEducation"
+  },
+  {
+    "id": 2,
+    "text": "Ethereum is more than a token: it is a programmable network where developers build applications and smart contracts. Learn how the ecosystem works before forming an opinion. #Ethereum #ETH #Blockchain"
+  },
+  {
+    "id": 3,
+    "text": "Market volatility is a reminder that position sizing matters. A plan should define risk before an entry, not after a trade moves against you. Education first. #RiskManagement #Crypto"
+  },
+  {
+    "id": 4,
+    "text": "Altcoins can behave very differently from Bitcoin. Liquidity, token supply, utility, adoption and security all deserve research before drawing conclusions. #Altcoins #DYOR"
+  },
+  {
+    "id": 5,
+    "text": "BNB is part of a broader blockchain ecosystem. When researching any network token, look beyond headlines: understand its use cases, token economics and risks. #BNB #Binance"
+  },
+  {
+    "id": 6,
+    "text": "Not every breakout is sustainable. Volume, market structure and the wider market environment can help explain whether a move has broad participation. #TechnicalAnalysis #Crypto"
+  },
+  {
+    "id": 7,
+    "text": "Stablecoins are designed to track the value of another asset, often a fiat currency. They still carry issuer, reserve, smart-contract and regulatory risks. #Stablecoins #CryptoEducation"
+  },
+  {
+    "id": 8,
+    "text": "Self-custody means controlling your own private keys. That brings responsibility: secure backups, verify addresses and never share recovery phrases. #CryptoSecurity #Web3"
+  },
+  {
+    "id": 9,
+    "text": "Blockchain transactions are generally difficult to reverse. Always double-check the network and destination address before sending digital assets. #Security #Blockchain"
+  },
+  {
+    "id": 10,
+    "text": "Token market capitalization is price multiplied by circulating supply. It is a useful comparison metric, but it does not tell the whole story about liquidity or valuation. #Tokenomics #Crypto"
+  },
+  {
+    "id": 11,
+    "text": "Circulating supply, total supply and maximum supply are different measures. Check which one a project uses before comparing tokens. #Tokenomics #Altcoins"
+  },
+  {
+    "id": 12,
+    "text": "On-chain data can provide clues about network activity, but a single metric rarely explains the whole market. Combine data with context and skepticism. #OnChain #CryptoResearch"
+  },
+  {
+    "id": 13,
+    "text": "DeFi offers services such as swaps, lending and liquidity provision through smart contracts. These systems can introduce code, liquidity and liquidation risks. #DeFi #Web3"
+  },
+  {
+    "id": 14,
+    "text": "Impermanent loss is a risk liquidity providers may face when token prices move relative to each other. Understand the mechanics before providing liquidity. #DeFiEducation"
+  },
+  {
+    "id": 15,
+    "text": "Layer 2 networks aim to improve blockchain scalability by processing activity outside a base layer while relying on it in different ways. Security models vary. #Layer2 #Ethereum"
+  },
+  {
+    "id": 16,
+    "text": "Bitcoin mining helps secure the network and process transactions through proof of work. Mining economics depend on rewards, fees, energy and equipment costs. #BitcoinMining #BTC"
+  },
+  {
+    "id": 17,
+    "text": "Proof of stake and proof of work use different methods to help secure blockchains. Each design has trade-offs in participation, security and resource use. #Blockchain #CryptoEducation"
+  },
+  {
+    "id": 18,
+    "text": "Crypto charts show historical market behavior, not certainty about the future. Treat indicators as tools for analysis, never as guarantees. #TradingEducation #DYOR"
+  },
+  {
+    "id": 19,
+    "text": "A trading journal can reveal patterns that memory misses. Record the plan, risk, execution and lesson from each trade—wins and losses alike. #TradingPsychology #RiskManagement"
+  },
+  {
+    "id": 20,
+    "text": "FOMO can turn a researched plan into an impulsive decision. A written strategy and predefined risk limits can help keep emotions from taking control. #TradingPsychology #Crypto"
+  },
+  {
+    "id": 21,
+    "text": "Liquidity describes how easily an asset can be bought or sold without moving its price too much. Thin liquidity can increase slippage and volatility. #MarketLiquidity #Crypto"
+  },
+  {
+    "id": 22,
+    "text": "Slippage is the difference between an expected execution price and the actual price. It can be especially important in fast or low-liquidity markets. #TradingBasics #Crypto"
+  },
+  {
+    "id": 23,
+    "text": "DYOR means doing your own research. Read project documentation, examine token distribution, check audits and investigate risks—not just promotional posts. #DYOR #Web3"
+  },
+  {
+    "id": 24,
+    "text": "Smart-contract audits can help identify vulnerabilities, but an audit is not a guarantee that a protocol is safe. Review scope, findings and later code changes. #SmartContracts #Security"
+  },
+  {
+    "id": 25,
+    "text": "Bridges connect blockchain ecosystems, but they add technical and operational risks. Research the bridge design and security history before using one. #CrossChain #Web3"
+  },
+  {
+    "id": 26,
+    "text": "Market sentiment can change quickly. Separate measurable facts from speculation, and avoid treating social-media excitement as proof of value. #CryptoMarkets #DYOR"
+  },
+  {
+    "id": 27,
+    "text": "Exchange order books display buy and sell interest at different prices. They can help explain liquidity, but displayed orders may change or disappear. #OrderBook #TradingEducation"
+  },
+  {
+    "id": 28,
+    "text": "Funding rates in perpetual futures can indicate the balance between long and short positioning. They are one data point, not a standalone trading signal. #Derivatives #Crypto"
+  },
+  {
+    "id": 29,
+    "text": "Never risk money you cannot afford to lose. Crypto markets are volatile, and protecting your financial wellbeing matters more than chasing every opportunity. #RiskManagement #Crypto"
+  },
+  {
+    "id": 30,
+    "text": "Stay curious, verify information and keep learning. The strongest crypto research habit is asking better questions—not following every prediction. NAMUS MM. #CryptoEducation #NAMUSMM"
+  }
+]
